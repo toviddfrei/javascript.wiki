@@ -1,6 +1,6 @@
 Welcome to the javascript wiki!
 
-¡We talk about javascript!
+[¡We talk about javascript!](https://github.com/toviddfrei/javascript/wiki/main#main)
 
 Por mucho que lo intente, me limita mucho expresarme en ingles, por lo tanto lo primero pedir disculpas y lo segundo recomendar mi funcionamiento, google traductor. Pasando este bache de comunicación y dado que la base de esta wiki es un lenguaje de comunicación creo que no sera ningun problema entendernos que es el objetivo.
 
