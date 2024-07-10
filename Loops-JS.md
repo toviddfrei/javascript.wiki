@@ -10,15 +10,17 @@ Los bucles en definitiva, son mecanismos de repetición, valoremos cualquier art
 
 Espero que haya quedado clara la idea, nuestros loops, sean del tipo que sean, su objetivo es repetirse, y nosotros aprovechamos este funcionamiento para realizar tareas, claro esta, repetitivas. Sin más comencemos con los tipos de bucle que existen en javascript, hay que tener en cuenta que dentro del funcionamiento general siempre hay particularidades, y por supuesto cada lenguaje aprovecha sus loops de forma distinta, en el caso de javascript, tenemos una amplia variedad de estas piezas, estos motorcitos que siempre estan a punto para repetir. Un ejemplo muy visual.
 
+```javascript
 %%script Node
 
 for( i=0 ; i<3 ; i++ ) {
     console.log( 'Hola, soy tú loop' );
 }
 
-Hola, soy tú loop
-Hola, soy tú loop
-Hola, soy tú loop
+// Hola, soy tú loop
+// Hola, soy tú loop
+// Hola, soy tú loop
+```
 
 Rápidamente, for es un loop básico desde hace muchos años, lo hemos declarado, dandole un contador i es igual a 0, le hemos dado una condición ha cumplir, ser menor al número 3, y le hemos dado vida, en cada iteración del bucle o loop, sumamos 1 a i.
 
