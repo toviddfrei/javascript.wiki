@@ -1,6 +1,6 @@
 # Main
 
-- ¿Qué tipo de bucles hay en JS?
+- [¿Qué tipo de bucles hay en JS?](https://github.com/toviddfrei/javascript/wiki/Loops-JS)
 - ¿Cuáles son las diferencias entre const, let y var?
 - ¿Qué es una función de flecha?
 - ¿Qué es la deconstrucción de variables?
