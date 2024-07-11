@@ -198,3 +198,6 @@ for(brand in brands){
 }
 ```
 
+Tal como vemos hemos confeccionado un bucle for...in, con su variable, respetando la convención, siendo el singular del nombre de la matriz, y vemos como extrae cada elemento de la matriz. Utilizando la notación de corchetes podemos extraer el valor de la posición, por lo tanto, no invalida el trabajo de este motor sobre una matriz, pero ponerse y situaciones futuras es obligación del desarrollador, y si tuviera que utilizar este for...in para recorrer el retorno de una primera conexión a una API, desconocemos el tamaño y contenido de la matriz, la matriz puede contener múltiples tipos de datos, por lo tanto, si nos abstrajéramos a esta posible situación que nuestra aplicación puede encontrarse, este tipo de motor no lo utilizaríamos, utilizaríamos un for básico para ver que contiene la matriz antes de incluso especificar más el manejo de los datos que contiene.
+
+
