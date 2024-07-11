@@ -34,3 +34,7 @@ Por eso de tener un objetivo medianamente claro. Tengo que recalcar esta situaci
 Hagamos una similitud de nuestra vida diaria, si a un motor lo pasas de vueltas lo puede gripa, ¿no?, pues engrasemos bien esos motores.
 
 ### Bucles for, for...in, for...of, forEach()
+
+La familia de bucles for, desde hace mucho tiempo for proporciona la funcionalidad de repetir, automatizar tareas en programación ya no solo en JavaScript, lo puedes encontrar en más lenguajes, su uso es parecido, claro esta diferentes sintaxis, pero su funcionamiento es siempre igual, es un motor de repetición, una ametralladora de código, lo cargas y repite, repite, de verdad, no te aburrirás con ellos.
+
+#### Loops for
