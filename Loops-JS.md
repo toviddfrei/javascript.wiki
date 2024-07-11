@@ -38,3 +38,21 @@ Hagamos una similitud de nuestra vida diaria, si a un motor lo pasas de vueltas 
 La familia de bucles for, desde hace mucho tiempo for proporciona la funcionalidad de repetir, automatizar tareas en programación ya no solo en JavaScript, lo puedes encontrar en más lenguajes, su uso es parecido, claro esta diferentes sintaxis, pero su funcionamiento es siempre igual, es un motor de repetición, una ametralladora de código, lo cargas y repite, repite, de verdad, no te aburrirás con ellos.
 
 #### Loops for
+
+Como hemos empezado con ellos y son los más utilizados, vamos a discutir sobre las variedades que tiene for, la traducción sería "para", algo así como, "para", cuando la condición deje de cumplirse. Este tipo de bucles funciona de esa manera, como vemos en el ejemplo anterior, la condición era no ser mayor de 3, una vez cumplida esa condición el bucle o loop, se detiene y sale automáticamente a la siguiente línea de código.
+
+Esto es así porque es un bucle muy honesto, realizara iteraciones siempre que el resultado de la condición sea verdadero, si es resultado es verdadero entra en el bloque de código y realiza lo que le hayamos expresado, en cuanto la condición resulta falsa, sale a la línea siguiente al bucle. 
+
+Por lo tanto, volvamos un poco al comienzo. Vemos la sintaxis, palabra clave for seguida de paréntesis, seguida de llaves, cierre de la expresión del loop. Dentro de los paréntesis tenemos nuestro panel de control, dentro de las llaves tenemos nuestro equipamiento, otros bucles, otras condicionales, otras variables, no sé, cada uno monta el coche que le interesa en cada momento.
+
+**Estudiemos un poco más el panel de control, la expresión inicial, la expresión condicional y  la expresión de actualización**. 
+
+Cuando tras poner el primer paréntesis de apertura nos enfrentamos a la expresión inicial, entonces teniendo clara la expresión inicial, me haría una pregunta, ¿es necesaria, o es opcional, funcionaria un bucle sin expresión inicial, o lo sustituye por algún valor preestablecido?, veámoslo.
+
+```javascript
+let i = 0;
+
+for( ; i<3 ; i++ ) {
+    console.log( 'Hola, soy tú loop' );
+}
+```
