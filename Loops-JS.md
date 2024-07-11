@@ -134,3 +134,67 @@ Creo que se ve la historia tal como la quería contar, hasta el momento nuestro 
 
 Tras ver la familia for completa pasaremos a ver al amigo como os comente while y al primo del amigo do...while, en ese momento veremos la diferencia de funcionamiento sobre este mismo ejemplo. Sigamos, vamos on for...in.
 
+#### Loops for...in
+
+Si comentar nada, veamos el ejemplo siguiente que confeccionamos con un for, desarrollado con un for...in, una de las evoluciones que ha tenido el bucle básico for.
+
+```javascript
+/*
+let branch = 'Ferrari';
+
+for( ; branch === 'Ford' ;  ) {
+    console.log( 'Hola, soy tú Ford' );
+    break;
+}
+
+for( ; branch === 'Ferrari' ;  ) {
+    console.log( 'Hola, soy tú Ferrari' );
+    break;
+}
+*/
+
+// Utilizando for...in
+
+const branch = ['Ferrari', 'Ford'];
+
+for(car in branch){
+    if(car === 'Ferrari'){
+        console.log(car);
+        console.log( 'Hola, soy tú Ferrari' );
+    } else {
+        console.log(car);
+        console.log( 'Hola, soy tú Ford' );
+    }
+}
+```
+
+Anteriormente, comentábamos que según el objetivo, el contexto en el que te encuentres, los datos que tengamos que manipular, utilizaremos unos u otros, por eso es tan importante, clavar en la memoria estos conceptos, por ejemplo, en el ejemplo anterior, no obtenemos el resultado que esperamos, es evidente, yo quiero un Ferrari y me devuelve dos Ford, no me conformo, para nada, quiero mi coche.
+
+Pues vale, vemos que for...in no es el mejor loop para iterar sobre arrrays, ya que como ves no devuelve el valor del elemento dentro del bucle, si no devuelve la posición, por lo tanto, en esta búsqueda de valores, no encajaría del todo, ando buscando un Ferrari y me devuelve un Ford, no. Deberíamos usar un for tradicional que nos permite extraer y manejar un array completamente, y for...in queda para iterar sobre una colección de elementos que sea conocida, si nos fijamos, en el bucle ni damos expresión de inicio, ni expresamos condicional, ni creamos un actualizador, todo este trabajo lo crea, lo gestiona y lo realiza el propio for...in, lo único que nos pide es dar una variable itera dora, que no es más que una variable que guardara las posiciones extraídas del array en esa iteración, pasando a la siguiente al ritmo del loop, como convención común la variable itera dora en este caso car, es el singular del nombre del array, sería, cars, tal como vemos no he respetado la convención común para mostraros que estas normas, cuando hablamos de convenciones comunes, no son obligatorias, pero muestran tu perfil como desarrollador, conocer estas convenciones y aplicarlas también es importante. Por lo tanto, como hemos comentado antes, confeccionemos un bucle como es debido con el objetivo de que me traiga mi Ferrari. Si por favor. Gracias.
+
+```javascript
+const brands = ['Ferrari', 'Ford', 'Mercedes', 'Bmw', 'Opel', 'Citroen', 'Renault'];
+
+for(brand in brands){
+    if( brands[brand] === 'Ferrari'){
+        console.log( `${brands[brand]} Hola, soy tú Ferrari` );
+    } else {
+        console.log(`${brand} ${brands[brand]}, tambien tenemos a su disposicion`);
+    }
+}
+```
+
+Vamos a cambiarlo de sitio por suspicacias.
+
+```javascript
+const brands = ['Ford', 'Mercedes', 'Bmw', 'Ferrari', 'Opel', 'Citroen', 'Renault'];
+
+for(brand in brands){
+    if( brands[brand] === 'Ferrari'){
+        console.log( `${brands[brand]} Hola, soy tú Ferrari` );
+    } else {
+        console.log(`${brand} ${brands[brand]}, tambien tenemos a su disposicion`);
+    }
+}
+```
+
