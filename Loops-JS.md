@@ -56,3 +56,81 @@ for( ; i<3 ; i++ ) {
     console.log( 'Hola, soy tú loop' );
 }
 ```
+
+Como vemos, la expresión no es necesaria, reservamos su espacio, ya que for tiene que identificar cuál es la expresión inicial, la condicional y la actualización, pero no es necesario expresar ningún inicio, también a su vez nos permite una expresión de cualquier grado de complejidad, incluso declarar nuevas variables tal como veis en el primer ejemplo.
+
+Vale, creo que la llave de contacto la tenemos puesta, ahora vamos con el modo de conducción, la condicional. Ponemos un ejemplo, vale, que mola oír rugir esos motores.
+
+```javascript
+/*
+for( ; ; ) {
+    console.log( 'Hola, soy tú loop' );
+};
+*/
+```
+
+De momento los apago, si queréis ver un bucle infinito hay esta, tal como hemos hablado la expresión inicial no sería necesaria, si des comentara el bucle del ejemplo veríamos que la expresión de la condicional tampoco lo es, ya que for, si detecta que no hay condicional devuelve siempre verdadero, y como veis la expresión de actualización no es necesaria tampoco, lo cual nos deja que esa estructura que veis ahí, si la des comentara y la ejecutara empezaría a iterar una y otra vez de forma infinita mostrándonos en la consola el mensaje y solo deteniéndose cuando los recursos de la computadora se agotan, la memoria se puede colapsar, ya que el bucle sigue consumiendo memoria sin detenerse, reitero ya que **for ante la situación de que no hay expresión condicional que resolver siempre retorna verdadero**.
+
+Teniendo claro que tenemos un panel de control con tres controladores, tenemos que utilizarlos y dirigir el funcionamiento del motor elegido. Adecuar el inicio según necesitemos, la expresión inicial en si nos otorga una decisión que tipo de bucle elegir.
+
+Y aquí es donde podemos comenzar a responder la pregunta. ¿Qué tipo de bucle elegir?, por supuesto, respondiendo la que nos ha traído hasta aquí, antes. ¿Qué tipos de bucles existen?, bueno, son dos preguntas fundamentales. Para elegir debemos saber su utilidad, ¿no?, vale, pues consideremos que los bucles for, son utilices en todas las situaciones que necesites un loop, pero tienen la peculiaridad de no acceder al cuerpo del bucle(las expresiones situadas entre las llaves), si la expresión condicional es falsa, haya o no haya realizado alguna interacción, pongamos un ejemplo gráfico.
+
+```javascript
+let branch = 'Ferrari';
+
+for( ; branch === 'Ford' ;  ) {
+    console.log( 'Hola, soy tú Ford' );
+    break;
+}
+
+for( ; branch === 'Ferrari' ;  ) {
+    console.log( 'Hola, soy tú Ferrari' );
+    break;
+}
+```
+
+Vemos el retorno, me ha traído mi Ferrari, jejej. Fuera de bromas, el for de Ford, jejeje, va que sí, ha llegado al primer for ha evaluado, el retorno false, ha hecho terminar el for y salir a la siguiente línea, donde ha encontrado otro for que su retorno si ha sido verdadero, ha entrado en el bloque de código y lo ha ejecutado. 
+
+Podemos notar que estoy utilizando la palabra reservada break, después de sufrir varios bucles infinitos, siempre, siempre cuando realizo pruebas cierro el bucle, que es lo que hace break, tal como se traduce, rompe el bucle o loop y sale inmediatamente a la siguiente línea evitando que se produzcan bucles infinitos, que si revisamos los ejemplos anteriores lo son, no delimitamos el inicio, ni el fin del bucle, y en cuanto el for detecta la expresión condicional verdadera se lanza como un loco a repetirse. Insisto, cuidado con esto, break, en este caso si es una buena muletilla en todos los ejemplos y laboratorios que tengamos, una vez te cerciores que el loop está bien configurado, si sobra se borra, y digo si sobra, veremos en breve que algunas veces podemos buscar esa situación.
+
+Creo que como parte básica tenemos lo que queremos, sabemos para qué sirve un bucle, hemos visto el funcionamiento, su utilidad y hemos visto el peligro de no controlarlos, hemos visto algo de sintaxis. Pero diría que podemos avanzar en nuestro recorrido.
+
+Quisiera dejar un caso base con for y trasladarlo a todos los demás tipos que vamos a ver, creo que comparando como lo expresamos y la utilidad que tiene podemos ir introduciéndolo en la cabeza. Pues contemos una historia si te parece.
+
+```javascript
+// Historia
+// Era se una vez una fabrica de automoviles
+// que los hacian a mano cada coche que se fabricaba
+
+const makecar = ['carnumber1', 'carnumber2', 'carnumber3']; // solo fabricaban uno al día
+
+// Llego la epoca de la tecnologia y llegaron las máquinas
+
+let numcarmakediary = 9; 
+const makecarautomatic = [];
+
+for( numcarmakediary; numcarmakediary >= 0; --numcarmakediary ){
+    makecarautomatic.push(numcarmakediary);
+    if(numcarmakediary){
+        console.log(`${numcarmakediary} make model two motor 8v`);        
+    }
+    else if( !numcarmakediary ){
+        console.log(`${numcarmakediary} make model three motor 16v`);
+    }
+    else {
+        console.log('tomorrow more...go happy with family');
+    }
+}
+
+// Compararon la situacion anterior
+console.log(makecar);
+// Claramente la repeticion de tareas por una maquina nos favorece, benditos bucles.
+console.log(makecarautomatic);
+```
+
+Comentamos rápidamente este ejemplo que intentaremos adaptar a todos los tipos de bucles que vamos a discutir, este bucle actúa sobre una matriz de elementos, en este caso vehículos fabricados, los bucles su hábitat natural es recorrer colecciones de elementos, matrices, listas, etc., pues tenemos que tener claro que estas colecciones su comienzo es la posición 0, entonces si digo fabricar máximo 10 coches día y comenzamos en la 0 posición, tenemos 9 posiciones máximas, siempre uno menos que lo solicitado, este concepto al final se clava en la mente, pero tiene que estar nítido para evitarnos errores.
+
+Creo que se ve la historia tal como la quería contar, hasta el momento nuestro script eran pasivos, hacían algo paraban, ahora es como haber encontrado el enchufe de la luz, a funcionar todo el mundo, luce citas por todas partes, en cierta forma cuando asimile los bucles, su uso, los beneficios que pueden retornar fue un crecimiento fundamental, fue como dar vida a algo que podemos controlar, podemos decirle que nos revise el interior de no sé cuantos archivos y nos devuelva la primera palabra de cada archivo, ya ves que todo, a nosotros es tarea nos limitaría, para un bucle es como salir de paseo. Bueno, creo que conceptos y ejemplos superados, ¿no?, vamos a ver algunos más de la familia for, dato familia for, si for tiene algunas modificaciones posibles, que adaptan su sintaxis para ejecutarse en algunos contextos específicos.
+
+Tras ver la familia for completa pasaremos a ver al amigo como os comente while y al primo del amigo do...while, en ese momento veremos la diferencia de funcionamiento sobre este mismo ejemplo. Sigamos, vamos on for...in.
+
