@@ -3,5 +3,5 @@
   - ### [Bucle for, for...in, for...of, forEach()](https://github.com/toviddfrei/javascript/wiki/Loops-JS#bucles-for-forin-forof-foreach)
     - #### [Loop for](https://github.com/toviddfrei/javascript/wiki/Loops-JS#loops-for)
     - #### [Loop for...in](https://github.com/toviddfrei/javascript/wiki/Loops-JS#loops-for...in)
-    - #### [Loop for...of](https://github.com/toviddfrei/javascript/wiki/Loops-JS#loops-for...of)
+    - #### [Loop for...of](https://github.com/toviddfrei/javascript/wiki/Loops-JS#loop-forof)
     - #### [Loop forEach()](https://github.com/toviddfrei/javascript/wiki/Loops-JS#loop-foreach-o-m%C3%A9todo-foreach)
