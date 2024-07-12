@@ -4,4 +4,4 @@
     - #### [Loop for](https://github.com/toviddfrei/javascript/wiki/Loops-JS#loops-for)
     - #### [Loop for...in](https://github.com/toviddfrei/javascript/wiki/Loops-JS#loops-for...in)
     - #### [Loop for...of](https://github.com/toviddfrei/javascript/wiki/Loops-JS#loops-for...of)
-    - #### [Loop forEach()](https://github.com/toviddfrei/javascript/wiki/Loops-JS#loops-forEach())
+    - #### [Loop forEach()](https://github.com/toviddfrei/javascript/wiki/Loops-JS#loop-foreach-o-m%C3%A9todo-foreach)
