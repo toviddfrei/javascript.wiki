@@ -200,4 +200,89 @@ for(brand in brands){
 
 Tal como vemos hemos confeccionado un bucle for...in, con su variable, respetando la convención, siendo el singular del nombre de la matriz, y vemos como extrae cada elemento de la matriz. Utilizando la notación de corchetes podemos extraer el valor de la posición, por lo tanto, no invalida el trabajo de este motor sobre una matriz, pero ponerse y situaciones futuras es obligación del desarrollador, y si tuviera que utilizar este for...in para recorrer el retorno de una primera conexión a una API, desconocemos el tamaño y contenido de la matriz, la matriz puede contener múltiples tipos de datos, por lo tanto, si nos abstrajéramos a esta posible situación que nuestra aplicación puede encontrarse, este tipo de motor no lo utilizaríamos, utilizaríamos un for básico para ver que contiene la matriz antes de incluso especificar más el manejo de los datos que contiene.
 
+#### Loop for...of
+
+Bueno, también podemos encontrar los valores de los elementos de un array utilizando al gemelo de loop for...in, for...of, lo que retorna son los valores de los elementos de la matriz, el funcionamiento, la sintaxis son idénticos, son gemelos, la única diferencia es con que dato trabajan, for...in, maneja la posición, for...of, maneja el valor. Creo que estas dos herramientas también pasan a la caja, bien organizadas, son un complemento perfecto para nuestro trabajo. Vemos el ejemplo anterior con for...of. También ahí que decir, que seguimos manteniendo que ante lo desconocido de una conexión inicial con una base de datos, una API, siempre es mejor conocer lo que trae, utilicemos el for básico.
+
+```javascript
+const brands = ['Ford', 'Mercedes', 'Bmw', 'Ferrari', 'Opel', 'Citroen', 'Renault'];
+
+for(brand of brands){
+    if( brands[brand] === 'Ferrari'){
+        console.log( `${brands[brand]} Hola, soy tú Ferrari` );
+    } else {
+        console.log(`${brand} ${brands[brand]}, tambien tenemos a su disposicion`);
+    }
+}
+```
+
+Es visual de lo que hablamos, solo hemos modificado el in por el of, y devuelve undefined la posición de valor que antes teníamos que ir a buscarla, la retorna directamente como in retornaba la posición, y si nadie se ha percatado, me he vuelto a quedar sin mi Ferrari, la condicional no sabe por donde va, no es el dato que esperaba y me deja sin coche otra vez. Lo terminamos bien, ¿no?
+
+```javascript
+const brands = ['Ford', 'Mercedes', 'Bmw', 'Ferrari', 'Opel', 'Citroen', 'Renault'];
+
+for(brand of brands){
+    if( brand === 'Ferrari'){
+        console.log( `Hola, soy tú ${brand}`);
+    } else {
+        console.log( `Tambien tenemos a su disposicion ${brand}` );
+    }
+}
+```
+
+#### Loop forEach() o método forEach()
+
+Vamos a explicarlo con un ejemplo, en sí es un loop, pero con traje de método, finaliza con paréntesis, entonces eso ya nos tiene que decir algo.
+
+```javascript
+const brands = ['Ford', 'Mercedes', 'Bmw', 'Ferrari', 'Opel', 'Citroen', 'Renault'];
+
+brands.forEach((element) => console.log(element));
+```
+
+Aunque parezca raro, es lo mismo que hemos estado haciendo, iterar sobre un array, que nos ofrece forEach(), la facilidad de iterar sobre un elemento en exclusiva desde una función que como veis, y leemos la sintaxis, tenemos un array de marcas de coches, denominado brands, y le decimos pasa tus elementos a forEach(), uno a uno y después a través de una función de flecha, retorna por consola el valor de cada elemento iterado de la matriz. Podríamos modificar el parámetro que pasamos a la función y llamarle pepe si queremos.
+
+```javascript
+const brands = ['Ford', 'Mercedes', 'Bmw', 'Ferrari', 'Opel', 'Citroen', 'Renault'];
+
+brands.forEach((pepe) => console.log(pepe));
+```
+
+Sin problema, queda reflejado que la matriz ya la tiene forEach() y parámetro, dato, elemento a elemento va a iterar por ella, devolviendo o retornando lo que el bloque de la función le demande. Está operativa, esta funcionalidad es de lo más moderno que JavaScript nos ofrece en soluciones de loop o bucles. Vamos a continuar un poco más, obviamente, si hemos podido reducir toda nuestra lógica a una línea, debemos seguir aprendiendo en ese camino. A mi gusto este código es mucho más bonito, que llaves, condicionales, etc. Mmmmm, ¿falla algo?, como siempre me he quedado sin coche. No sé, creo que voy a seguir protestando, quiero mi coche.
+
+```javascript
+const brands = ['Ford', 'Mercedes', 'Bmw', 'Ferrari', 'Opel', 'Citroen', 'Renault'];
+
+brands.forEach( function(brand) {
+    
+        if( brand === 'Ferrari' ){
+            console.log('Hola, soy tú ' + brand); 
+            console.log('Añadido por las molestias : Climatizador + Kit deportivo, ' + 'la marca ' + brand);
+        }
+        else{
+            console.log('También tenemos: ' + brand);
+        }
+})
+```
+
+Como vemos, podemos crear nuestras historias, repetirlas, modificarlas, con forEach() se abre un mundo de posibilidades, reduces o automatizas tantos pasos que te da tiempo a centrarte en tu objetivo, tienes disponible el elemento completamente para ti, iterara por toda la matriz, pero la especificación de trabajar uno a uno ya directamente en una función personalizada para él, me abstrae a que podríamos crear condicionales individuales, para tratar cada elemento, podría ser un panel de control para tratar a los usuarios personalmente, obtenemos otra herramienta que merece un solo estante para ella, cuando hablemos de for loop  y familia, tiene su estante bien etiquetado, uso a diario y no te aburres, ya me dirás, me han dado un juguete. Seguir investigando en el uso de cada uno de ellos es fundamental para comprenderlos, pero sobre todo para ponerlos en práctica, si no en producción todavía, muy pronto seguro.
+
+#### Objetos y como recorrerlos
+
+Hemos estado comentando, discutiendo sobre loop en estos últimos párrafos, pero ante la frase JavaScript está basada en objetos, es un lenguaje POO, me veo obligado a exponer la forma que JavaScript maneja esta situación, recordamos que todo en JavaScript son objetos, los objetos contienen pares de clave:valor, por lo tanto, la base de esta situación es como recorrer un objeto y poder extraer esos pares. La forma ya la hemos visto es fundamentalmente con el loop for...in, lo vemos.
+
+```javascript
+const usercamp = {
+    name : 'Daniel',
+    nick : 'Dani',
+    age : 52,
+    language : 'spain'
+}
+
+for(user in usercamp){
+    console.log( user + ' : ' + usercamp[user]);
+}
+```
+
+Tal como hemos visto antes, con for...in y for...on, tenemos una amplia gama para poder trabajar con cualquier tipo de estructura, matrices, objetos, listas, apis, bases de datos. Un, pero más por favor, tal como hemos visto, los loops han evolucionado, se han adaptado, han mejorado, en nuestro empeño por ser desarrolladores no cabe más que imitarlos, repetir, practicar, repetir, practicar, evolucionar.
 
