@@ -347,3 +347,45 @@ do {
 Comprueba la condición y se detiene, ojo así como lo ves si cambiamos el valor de la variable a true, lo convertimos en un bucle infinito, creo que después de mi insistencia apreciamos porque. ¿No? Si no lo paramos, él sigue, sigue, insiste, resiste... Pongamos un ejemplo general de todo lo que hemos visto hasta el momento y juguemos un ratito con nuestro loop. Nos queda ver complementos como yo digo, aunque ya hemos visto algunos, break, continue, labered, switch, son estructuras, sintaxis, expresiones que están totalmente relacionadas con los loops y creo necesario estar como mínimo informado.
 
 [script muestra](https://github.com/toviddfrei/javascript/blob/main/script/script-search-test.js)
+
+En unas pocas líneas, hemos preparado una base útil para un montón de opciones, puede buscar dentro de las notas, hace la búsqueda en el título y en el texto, seguramente habría opciones muchas más válidas e incluso mucho más vistosas, pero a título personal considero que si no nos proponemos hacer cosas, este pequeño script, seguramente con un montón de fallos y estructuras que de aquí 6 meses volveré a revisar y me sorprenderé a mí mismo, si no tenemos esa aptitud de investigación, creo que no es un buen camino para evolucionar, mi deseo es evolucionar, esa sensación de poder repasar las etapas por las que has pasado, a mí como he dicho a título personal me produce satisfacción y sobre todo, me alienta para seguir, seguir, seguir, tal como un bucle. Espero que la base esta puesta y os deseo que disfrutéis mucho repitiendo. Ahora terminamos con complementos. 
+
+### Expresiones de manejo de bucles o loops, continue, break y labeled
+
+Como he venido comentando esta sección trataremos de complementos para nuestros bucles, son complementos necesarios no nos equivoquemos, son palabras reservadas como continue y break, vamos a ver en que nos pueden ayudar, evidentemente break, lo conocemos, es un semáforo en rojo, en cuanto aparece break, se detiene el bucle y salta a la siguiente línea, tal como lo hemos estado utilizando, no tenemos claro un bucle, break y vemos primero el resultado evitándonos bucles infinitos. Entonces queda claro que continue expresa lo que dice, es un semáforo en ámbar, si lo utilizamos en while, salta a la condición, si lo utilizamos en for salta al incrementador. Vemos un ejemplo.
+
+
+```javascript
+for(i=0; i<3; i++){
+    console.log(i);
+    continue;
+}
+
+for(i=0; i<3; i++){
+    console.log(i);
+    break;
+}
+```
+
+Vemos la diferencia, continue terminará la iteración, saltando a la expresión actualizadora y continuando con la siguiente interacción, sin embargo, break, termina el bucle inmediatamente, sale de él.
+
+```javascript
+let i= 0;
+
+firstlabel: while(i<3){
+    console.log('while externo :' + i);
+    i++;
+    if(i>1){
+        j = 0;
+        secondlabel: while(j<5){
+            console.log('while interno :' + j);
+            j++;
+            if(j>3){
+                continue firstlabel;
+            }
+        }
+    }
+}
+```
+
+La verdad que tener disponibles estos complementos, es alcanzar un nivel de control de tus iteraciones muy grande. Creo que en cuanto a tipos de bucles en JS, vamos bastante servidos, ahora solo queda probarlos, ver cuál te hace sentir más cómodo, ver cuál se adapta mejor a un trabajo u otro, en definitiva conocer las opciones te da la opción de decidir.
