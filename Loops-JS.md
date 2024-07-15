@@ -286,3 +286,64 @@ for(user in usercamp){
 
 Tal como hemos visto antes, con for...in y for...on, tenemos una amplia gama para poder trabajar con cualquier tipo de estructura, matrices, objetos, listas, apis, bases de datos. Un, pero más por favor, tal como hemos visto, los loops han evolucionado, se han adaptado, han mejorado, en nuestro empeño por ser desarrolladores no cabe más que imitarlos, repetir, practicar, repetir, practicar, evolucionar.
 
+### Bucles while y do...while
+
+Otro tipo o incluso otra familia de bucles, son los while, el loop while básico es semejante al for básico con diferencias grandes en la sintaxis, while es mucho más sencillo de poner en marcha, tan solo con una condicional reacciona. Pero cuando veamos el primo do...while, ahí si podremos apreciar dos tipos distintos de hacer las cosas, vamos a mantener un poco el suspense como las películas. Veamos primero al amigo de for, while.
+
+#### Loops while
+
+El funcionamiento de while es el mismo que for, siempre que la condición especificada se retorne el true while entrara en su bloque de código y lo ejecutara, lo que si vamos a notar es una gran diferencia en la sintaxis, comenzamos con while, la traducción queda muestra de como funciona el amigo, mientras sea verdad sigue, tal cual. Abrimos paréntesis y le expresamos la condición que deseamos que se cumpla, cerramos paréntesis, abrimos llaves y dejamos correr nuestra imaginación en el bloque de código, cerramos llave y listo. Veamos un ejemplo conocido.
+
+```javascript
+let n = 0;
+
+while( n < 3 ) {
+    console.log('Soy tú loop while');
+    break;
+}
+```
+
+Un detalle, si a este bucle no le pongo límite, es un bucle infinito. Algo por lo que pase, estoy pasando y pasaré es olvidarme de que while no tiene límite, si no le pongo contador, si no le digo que n de alguna manera se incremente, siempre será menor a tres, por lo tanto, la condicional siempre será verdadera  y que pasa cuando un condicional siempre es verdadero dentro de un loop que se hace infinito, cuál es mi objetivo en este caso, imprimir tres veces el mensaje, pues al asunto.
+
+```javascript
+let n = 0;
+
+while( n < 3 ) {
+    console.log('Soy tú loop while');
+    n++;
+    console.log('Iteración número : ' + n);
+    //break;
+}
+```
+
+Algo diferente con un mismo resultado, ¿no? Siempre con while hay que marcarle de cerca. While solo necesita una condición para ponerse en marcha y ya está, si nosotros no lo dirigimos es un caballo desbocado, en ocasiones nos puede ser útil, pero con mucho cariño, tal como hemos visto que for, requiere algunos condicionantes para convertirse en infinito, while propicia esta situación si no estamos muy atentos.
+
+```javascript
+let condittru = true;
+
+while(condittru === true){
+    console.log('Solo si es verdadero');
+    break;
+}
+
+for( ;condittru === true; ){
+    console.log('Solo si es verdadero');
+    break;
+}
+```
+
+#### Loops do...while
+
+Ahora que has conocido a while, vamos a ver a do...while, este loop cambia la dinámica de funcionamiento, hasta el momento todos los loops, comprueban la condicional si es verdadera entran al bloque de código y lo ejecutan si no lo es ni se asoman siquiera, bueno, pues do...while, como mínimo se asoma una vez, hace una primera pasada, ya que su condicional se comprueba al final de la iteración, por lo tanto, nos permite ejecutarlo como mínimo una vez, algo que no tenemos con el resto, nos permite dar salida a un flujo de datos que no tenemos la certeza de que pueda retornar verdadero. Creo que el ejemplo comparativo que vamos a ver nos lo aclarara.
+
+```javascript
+let condittru = false;
+
+do {
+    console.log('Solo la primera vez');
+} while ( condittru===true );
+```
+
+Comprueba la condición y se detiene, ojo así como lo ves si cambiamos el valor de la variable a true, lo convertimos en un bucle infinito, creo que después de mi insistencia apreciamos porque. ¿No? Si no lo paramos, él sigue, sigue, insiste, resiste... Pongamos un ejemplo general de todo lo que hemos visto hasta el momento y juguemos un ratito con nuestro loop. Nos queda ver complementos como yo digo, aunque ya hemos visto algunos, break, continue, labered, switch, son estructuras, sintaxis, expresiones que están totalmente relacionadas con los loops y creo necesario estar como mínimo informado.
+
+[script independiente muestra]()
