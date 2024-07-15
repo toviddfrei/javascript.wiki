@@ -10,4 +10,10 @@
     - #### [Loop while](https://github.com/toviddfrei/javascript/wiki/Loops-JS#loops-while)
     - #### [Loop do...while](https://github.com/toviddfrei/javascript/wiki/Loops-JS#loops-dowhile)
   - ### [Expresiones continue, break](https://github.com/toviddfrei/javascript/wiki/Loops-JS#expresiones-de-manejo-de-bucles-o-loops-continue-break-y-labeled)
-
+- ## [Variables](https://github.com/toviddfrei/javascript/wiki/Variables)
+- ## [Función de flecha]()
+- ## [Deconstrucción de variables]()
+- ## [Operador de extensión]()
+- ## [Programación orientada a objetos(POO)]()
+- ## [Promesas en JavaScript]()
+- ## [Hazte amigo de async y de await]()
