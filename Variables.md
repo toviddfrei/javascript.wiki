@@ -364,3 +364,9 @@ console.log(constobjeto.tercero);
 ```
 
 Si alguna definición le puedo otorgar ahora a const es versátil, ¿qué hay por encima de navaja suiza?
+
+#### let variable
+
+Definir ahora let, que os parece si lo resumimos, let es una variable que si se deja reasignar, si se deja volver a ser declarada, es una variable que funciona en ámbito de bloque, por lo tanto, solo existe en el bloque declarado. Su uso es inferior a const, y la diferencia clave con const es la usabilidad, queremos algo fijo, inmutable, que queramos utilizar en muy distintos ámbitos, usamos const, queremos algo más flexible, que nos permita su uso en ámbitos diferentes manteniendo la declaración intacta, elegiremos let. Por ejemplo, creo que es más visible utilizar una variable let como contador en un bucle while que utilizar una variable const. Un ejemplo y terminamos.
+
+
