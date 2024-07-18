@@ -379,3 +379,114 @@ while(counter<5){
 ```
 
 ![loopwhile](https://github.com/toviddfrei/javascript/blob/main/img/loopwhile.jpg)
+
+```javascript
+/*
+const counter = 0;
+
+while(counter<5){
+    console.log('Lo veo más usable en este caso');
+    // counter++; // TypeError: Assignment to constant variable.
+}
+*/
+```
+
+Evidente, hemos dicho que la variable const es inmutable, que no admite la reasignación, en ningún lugar nos valdría como opción para un contador, una variable que está hecha para ser dinámica modificando sus valores. Está visto ¿no?, vale, pues como llega la hora de var, démonos un final lógico, la diferencia entre let y var están más que expuestas, ya que let es hermanastra de const y casi todos los ejemplos de la sección anterior comparaban diferencias entre el tipo de var y el de const y let, vale, pues una gran diferencia y creo que fundamental, el uso de var no está recomendado desde el 2015 que aparecen let y const, hagamos caso a las recomendaciones de uso y evitemos var excepto en código anterior al 2015 que es evidente no teníamos otra opción. Ahora, si la tenemos, utilicémosla.
+
+#### var variable
+
+Pues pasa un poco lo mismo que con let, he vaciado todo el arsenal en const y casi no queda nada para esta sección, aunque quería resaltar un traer un código que ya hemos visto, lo pego y lo analizamos un segundo como final de esta pregunta. 
+
+```javascript
+var variablevar = 10;
+
+function manejarvariablevar(numberpasado){
+    variablevar = variablevar + numberpasado;
+    return variablevar;
+}
+
+console.log(manejarvariablevar(1));
+console.log(variablevar);
+```
+
+Si vemos este script, variable global var declarada y asignada, la función que pasa un número para sumar y un retorno de la variable, tenemos una miga de pan para la función pasando como parámetro un 1 uno tenemos también una salida por consola del valor de la variable actual. Vale, nos fijamos en la forma de declarar las variables y de la expresión del retorno. Vamos a modificar unas cosillas y veremos los resultados.
+
+```javascript
+var variablevar = 10;
+
+function manejarvariablevar(numberpasado){
+    var variablevar = variablevar + numberpasado;
+    return variablevar;
+}
+
+console.log(manejarvariablevar(1));
+console.log(variablevar);
+```
+
+Este es el funcionamiento de var, no detecta el valor numérico de la variable interna al declararla local a la función, no podemos llamarla, de esta forma retornará que el tipo no es el esperado.
+
+```javascript
+function manejarvariablevar(){
+    if(variablevar>25){
+        variablevar = 500;
+        return variablevar;
+    }else{
+        variablevar = 0;
+        return variablevar;
+    }
+}
+
+function seguirmanejandovariablevar(numberpasado){
+   variablevar = variablevar + numberpasado;
+   return manejarvariablevar();
+}
+
+//console.log(seguirmanejandovariablevar(1));
+//console.log(variablevar);
+```
+
+Esta situación es la que pretendía mostrar, eliminamos del ámbito global la variable var, entonces nos devuelve error de variable var no definida, y tiene toda la razón, la hemos definido en dos funciones diferentes, sí que las funciones se llaman una a la otra, pero no pueden trasladarse valores de variables declaradas locales, para poder compartir esos valores y demás elementos de las funciones llamadas, debemos utilizar la expresión this, que recordemos es una lapa, se adhiere al objeto y nos proporciona un mapeo de su interior.
+
+```javascript
+function manejarvariablevar(){
+    if(variablevar>25){
+        variablevar = 500;
+        return variablevar;
+    }else{
+        variablevar = 0;
+        return variablevar;
+    }
+}
+
+function seguirmanejandovariablevar(numberpasado){
+   variablevar =  numberpasado;
+   manejarvariablevar(); 
+   return variablevar;
+}
+
+console.log(seguirmanejandovariablevar(36));
+```
+
+Con este ejemplo quiero terminar esta pregunta haciendo evidente que si se puede pasar valores de función en función sin preocuparnos de nada más declaramos todas la variable global y a disfrutar, y después de 400 líneas más de código, modificamos una variable que no toca y ale ahora si, a disfrutar, encuentra la aguja, tengamos un pajar lo mejor ordenado posible por aquello de que el que guarda siempre halla y mejor aún el que organiza siempre encuentra. Organicemos nuestra variable, utilicemos la que mayor rendimiento y opciones nos ofrezcan en cada momento, pero por encima de todo sigamos las recomendaciones tanto de uso como de denominación y seamos descriptivos y específicos, lo sufriremos menos seguro.
+
+Este ejemplo es ejemplo de lo que no hay que hacer, al contrario, en este caso y lo veníamos comentando para trasladar flujos entre funciones y no salirnos de los ámbitos locales, pero poder disponer de los objetos entre funciones u otras estructuras necesitamos utilizar la expresión this como vimos no hace mucho. Así, espero que esta pregunta nos introduzca en la base de este lenguaje, controlando donde y como depositamos los datos, encaramos mejor el futuro, nos permite conocer el flujo desde la base, la primera entrada de un usuario, los datos que han llegado de la última conexión a la API, todo eso se debe guardar y estructurar en diferentes variables, como he dicho es el coche al que subirse para avanzar en la comprensión y entendimiento de como funciona JavaScript.
+
+```javascript
+function manejarvariablevar(){
+    if(this.variablevar>25){
+        this.variablevar = 500;
+        return this.variablevar;
+    }else{
+        this.variablevar = 0;
+        return this.variablevar;
+    }
+}
+
+function seguirmanejandovariablevar(numberpasado){
+   this.variablevar =  numberpasado;
+   manejarvariablevar(); 
+   return this.variablevar;
+}
+
+console.log(seguirmanejandovariablevar(36));
+```
