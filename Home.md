@@ -6,7 +6,7 @@ Por mucho que lo intente, me limita mucho expresarme en inglés, por lo tanto, l
 
 En esta presentación quiero recalcar la satisfacción personal que me genera el hablar, escribir en este caso de un lenguaje de programación en público, era algo impensable para mí hace tan solo unos meses. Está claro que tengo que mejorar y mucho, pero el camino recorrido ha sido muy beneficioso. Y espero y deseo que leyéndome estas líneas, puedas ver y sentir lo que he querido ofrecerte, una visión personal del lenguaje JavaScript.
 
-# Main
+## Main
 
 - [¿Qué tipo de bucles hay en JS?](https://github.com/toviddfrei/javascript/wiki/Loops-JS)
 - [¿Cuáles son las diferencias entre const, let y var?](https://github.com/toviddfrei/javascript/wiki/Variables)
