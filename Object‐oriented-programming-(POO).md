@@ -160,7 +160,6 @@ console.log(newadmin);
 console.log(newguest);
 usertype.formateduserstatic(newadmin);
 usertype.formateduserstatic(newguest);
-```
 
 /*output
 Add new administrator user : Danieladm
@@ -172,6 +171,7 @@ usertype { user: 'Dani', type: 'guest' }
 ADM, Daniel
 GUEST, Dani
 */
+```
 
 Creo que está visto, le decimos a la clase que utilizamos su método estático pasándole el objeto ya creado, si nos percatamos cuando creamos el método estático y queremos tomar valores del objeto, tenemos que pasarle la clase completa como parámetro para poder disponer de este flujo de datos. Estos conceptos son importantísimos, ya que lo que viene los veremos mucho, estamos llegando a zonas ya de comenzar a sentar una base potente para comenzar con el desarrollo de nuestras aplicaciones y en breve tomaremos contacto con macros que utilizan el JavaScript moderno, combinando un montón de programación orientada a objetos, y ahora mismo tenemos la base en nuestras manos, a practicar, a practicar, a practicar. Ánimo.
 
