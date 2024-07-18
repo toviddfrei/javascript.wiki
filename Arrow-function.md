@@ -59,7 +59,7 @@ flechadefunciononeparametro('Da');
 
 Repetimos, el mismo funcionamiento, anoto una variación sintáctica cuando solo manejamos un parámetro, es cuestión nuestra utilizar los paréntesis, es evidente que en el momento tengamos dos parámetros debemos obligatoriamente utilizarlos, y separar con comas los parámetros, tal como ya conocemos de las declaraciones anteriores.
 
-````javascript
+```javascript
 flechafuncion = () => 10 + 10;
 
 console.log(flechafuncion());
