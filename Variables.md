@@ -378,3 +378,4 @@ while(counter<5){
 }
 ```
 
+![loopwhile](https://github.com/toviddfrei/javascript/blob/main/img/loopwhile.jpg)
