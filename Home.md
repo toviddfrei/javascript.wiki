@@ -1,6 +1,6 @@
 Welcome to the javascript wiki!
 
-[¡We talk about javascript!](https://github.com/toviddfrei/javascript/wiki#main)
+[¡We talk about JavaScript!](https://github.com/toviddfrei/javascript/wiki#main)
 
 Por mucho que lo intente, me limita mucho expresarme en inglés, por lo tanto, lo primero pedir disculpas y lo segundo recomendar mi funcionamiento, Google traductor. Pasando este bache de comunicación y dado que la base de esta wiki es un lenguaje de comunicación, creo que no será ningún problema entendernos, que es el objetivo.
 
@@ -10,7 +10,7 @@ En esta presentación quiero recalcar la satisfacción personal que me genera el
 
 - [¿Qué tipo de bucles hay en JS?](https://github.com/toviddfrei/javascript/wiki/Loops-JS)
 - [¿Cuáles son las diferencias entre const, let y var?](https://github.com/toviddfrei/javascript/wiki/Variables)
-- ¿Qué es una función de flecha?
+- [¿Qué es una función de flecha?]()
 - ¿Qué es la deconstrucción de variables?
 - ¿Qué hace el operador de extensión en JS?
 - ¿Qué es la programación orientada a objetos?
