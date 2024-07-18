@@ -14,5 +14,5 @@ En esta presentación quiero recalcar la satisfacción personal que me genera el
 - [¿Qué es la deconstrucción de variables?](https://github.com/toviddfrei/javascript/wiki/Destructuring-assignment)
 - [¿Qué hace el operador de extensión en JS?](https://github.com/toviddfrei/javascript/wiki/Spread-Operator)
 - [¿Qué es la programación orientada a objetos?](https://github.com/toviddfrei/javascript/wiki/Object%E2%80%90oriented-programming-(POO))
-- [¿Qué es una promesa en JS?]()
+- [¿Qué es una promesa en JS?](https://github.com/toviddfrei/javascript/wiki/Promise)
 - ¿Qué hacen async y await por nosotros?
