@@ -24,3 +24,4 @@ Pero podemos seguir desestructurando la matriz, asignando el resto a la variable
 
 Tal como he dicho esto es solo un modelo aclaratorio, que me puede valer en un momento preciso, si se quiere operar completamente con este método es bueno profundizar en el enlace.
 
+[Desestructuring javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)
