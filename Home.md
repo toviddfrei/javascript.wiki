@@ -14,3 +14,7 @@ Quiero recalcar la satisfacción personal que me genera el hablar, escribir en e
 - [¿Qué es la programación orientada a objetos?](https://github.com/toviddfrei/javascript/wiki/Object%E2%80%90oriented-programming-(POO))
 - [¿Qué es una promesa en JS?](https://github.com/toviddfrei/javascript/wiki/Promise)
 - [¿Qué hacen async y await por nosotros?](https://github.com/toviddfrei/javascript/wiki/Async-y-await)
+
+## Desestructuración en javascript
+
+- [¿Qué es la desestructuración en javascript?]()
